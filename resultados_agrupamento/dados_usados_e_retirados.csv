@@ -1,0 +1,22 @@
+fonte,dado,entrou?,motivo
+"SAEB alunos (5º, 9º, 3ª EM)",Q23d: me sinto seguro na escola,sim,régua do ranking A–E
+"SAEB alunos (5º, 9º, 3ª EM)","Q23c, Q23e, Q23h, Q23i: relação com os professores",sim,clima em sala; as que mais separaram seguros e inseguros na U2
+"SAEB alunos (5º, 9º, 3ª EM)",Q22f: professores falam de bullying e violência,sim,o que a escola faz em sala sobre violência
+"SAEB alunos (5º, 9º, 3ª EM)","Q14, Q19, Q20, Q24: tempo até a escola, reprovação, abandono, planos",sim,comparar os grupos (a Q24 não existe no 5º ano)
+"SAEB alunos (5º, 9º, 3ª EM)","estado, região, capital/interior, rede, localização",sim,comparar os grupos
+SAEB diretores,Q093–Q102: 10 tipos de violência,sim,violência segundo o diretor
+SAEB diretores,"Q082, Q104, Q105, Q123, Q196: aulas interrompidas, entrada, muros, polícia, projeto",sim,comparar os grupos
+"SAEB professores (5º, 9º, EM)",Q135–Q147: 13 tipos de violência,sim,violência segundo os professores
+SAEB escolas,matriculados,sim,tamanho da escola (só escolas públicas)
+PeNSE 2024,"tabelas 9.7, 9.8, 9.9, 9.10, 9.17","sim, por estado",validação externa
+SAEB 2021,todas as tabelas,não,códigos mudam a cada edição: não liga com 2023
+SAEB alunos,"Q01–Q13: cor, sexo, idade, família, bens",não,decisão do grupo: não comparar perfil nem renda
+SAEB alunos,"Q15, Q16: transporte",não,o tempo até a escola (Q14) já resume o trajeto
+SAEB alunos,"Q17, Q18, Q21: vida antes ou fora da escola",não,não falam do que acontece na escola
+SAEB alunos,"Q22a–e, Q22g, Q22h: temas das aulas",não,repetem a ideia do clima em sala
+SAEB alunos,"Q23a, Q23b, Q23f, Q23g: interesse e aprendizado",não,"falam do aprendizado, não da relação com os professores"
+SAEB alunos e escolas,notas e nível socioeconômico (INSE),não,decisão do grupo: não comparar por nota nem renda
+SAEB alunos,peso amostral,só na figura 1,aqui cada escola conta uma vez
+SAEB 2º ano,alunos e professores do 2º ano,não,o 2º ano não tem questionário de segurança
+SAEB itens e secretários,"TS_ITEM, TS_SECRETARIO_MUNICIPAL",não,"falam da prova e do município, não da escola"
+PeNSE 2024,as outras 18 tabelas de segurança,não,não falam da escola

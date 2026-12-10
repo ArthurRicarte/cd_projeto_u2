@@ -4,3 +4,4 @@
 .venv/
 *.csv
 !resultados_seguranca/*.csv
+!resultados_agrupamento/*.csv

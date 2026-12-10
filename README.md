@@ -1,9 +1,19 @@
 # cd_projeto_u2
-Repositório para o trabalho do Projeto U2 da matéria de Ciência de Dados no BTI - IMD - UFRN
+Repositório para os trabalhos dos Projetos U2 e U3 da matéria de Ciência de Dados no BTI - IMD - UFRN
 
 Tema: Segurança na escola, com os microdados do SAEB 2023 (INEP) e, para validar, a PeNSE 2024 (IBGE).
 
 **Pergunta:** os alunos se sentem seguros na escola? O que está ligado a isso?
+
+## U3: segmentação das escolas (agrupamento)
+**Pergunta:** em quais escolas os alunos se sentem seguros, e o que essas escolas têm de diferente das outras?
+
+**Objetivo:** colocar as escolas num ranking de sensação de segurança, do grupo **A** (alunos mais seguros) ao **E** (menos seguros), descrever o perfil de cada grupo e descobrir quais fatores mais separam as escolas seguras das inseguras. Usa todos os dados da U2: alunos (5º ano, 9º ano e 3ª série EM), diretores, professores, escolas e PeNSE 2024 (por estado).
+
+Ordem: `coleta.ipynb` → `preparacao_agrupamento.ipynb` → `agrupamento.ipynb`.
+
+- `preparacao_agrupamento.ipynb`: explica a escolha dos dados (com a lista do que entrou e do que ficou de fora), monta a tabela com uma escola por linha (`dados_agrupamento/escolas.csv`), separa as séries, mostra o que anda junto com a insegurança e o achado principal (escola violenta com bom clima tem menos alunos inseguros do que escola tranquila com clima ruim), e prepara as variáveis para o agrupamento. Figuras e tabelas em `resultados_agrupamento/`.
+- `agrupamento.ipynb`: K-Means, escolha do número de grupos, ranking A–E, perfis dos grupos e cruzamentos (próxima etapa).
 
 ## Como rodar
 ```bash
