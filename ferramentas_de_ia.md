@@ -12,3 +12,6 @@ Citando as tecnologias de IA que utilizamos para auxiliar na produção dos proj
 - `Validação`: _(a preencher pelo grupo)_
 #### `Preparação do agrupamento 'preparacao_agrupamento.ipynb' (U3)`: Ajudou a montar a tabela com uma escola por linha juntando alunos (5º, 9º e 3ª EM), diretores, professores, escolas e PeNSE (por estado), a ajustar as respostas dos alunos pela série, a escolher as variáveis do modelo, a testar log e raiz quadrada nas variáveis assimétricas e a fazer as figuras de distribuição, outliers e correlação.
 - `Validação`: _(a preencher pelo grupo)_
+
+#### `Agrupamento 'agrupamento.ipynb' (U3)`: Ajudou a testar o número de grupos (cotovelo e silhueta), rodar o K-Means, ordenar os grupos de A a E, montar as tabelas de perfil e de cruzamento, testar a estabilidade (outras sementes, sem outliers e Ward) e fazer as figuras 5 a 8.
+- `Validação`: _(a preencher pelo grupo)_

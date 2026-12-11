@@ -13,7 +13,9 @@ Tema: Segurança na escola, com os microdados do SAEB 2023 (INEP) e, para valida
 Ordem: `coleta.ipynb` → `preparacao_agrupamento.ipynb` → `agrupamento.ipynb`.
 
 - `preparacao_agrupamento.ipynb`: explica a escolha dos dados (com a lista do que entrou e do que ficou de fora), monta a tabela com uma escola por linha (`dados_agrupamento/escolas.csv`), separa as séries, mostra o que anda junto com a insegurança e o achado principal (escola violenta com bom clima tem menos alunos inseguros do que escola tranquila com clima ruim), e prepara as variáveis para o agrupamento. Figuras e tabelas em `resultados_agrupamento/`.
-- `agrupamento.ipynb`: K-Means, escolha do número de grupos, ranking A–E, perfis dos grupos e cruzamentos (próxima etapa).
+- `agrupamento.ipynb`: escolhe o número de grupos (cotovelo e silhueta), forma 5 grupos com K-Means, ordena de A (menos inseguros) a E (mais inseguros), descreve o perfil de cada grupo, cruza com o que ficou fora do modelo e testa a estabilidade.
+
+**Resultado principal:** o grupo B tem 2 a 3 vezes mais violência que o D, mas menos alunos inseguros (21% × 24%), porque o clima em sala é melhor. A violência pesa, mas o clima com os professores pesa mais. Muros, polícia e projetos não separam os grupos.
 
 ## Como rodar
 ```bash
